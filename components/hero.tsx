@@ -1,3 +1,4 @@
+// Test commit for CodeRabbit
 "use client"
 
 import { MagneticButton } from "./magnetic-button"
